@@ -1,0 +1,30 @@
+{
+  "request_id": "demo-home-001",
+  "line_of_business": "homeowners",
+  "applicant": {
+    "age_band": "35-44",
+    "occupation_category": "professional"
+  },
+  "risk": {
+    "property_type": "detached_house",
+    "construction_year": 2008,
+    "postal_risk_zone": "Z3",
+    "insured_value_usd": 420000,
+    "security_features": ["monitored_alarm", "deadbolts"],
+    "distance_to_fire_station_km": 4.2
+  },
+  "claims": [
+    {
+      "type": "water_damage",
+      "year": 2023,
+      "amount_usd": 4800,
+      "status": "closed"
+    }
+  ],
+  "requested_coverage": {
+    "limit_usd": 420000,
+    "deductible_usd": 2500
+  },
+  "additional_context": "Roof replaced in 2021; electrical inspection passed."
+}
+
